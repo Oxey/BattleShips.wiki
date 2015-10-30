@@ -34,5 +34,3 @@ Sounds;
     * in the form of a .wav
 * End turn sequence
     * in the form of a .wav
-
-![admiral](http://img1.wikia.nocookie.net/__cb20100317183406/starwars/images/8/86/Imperial_Admiral.jpg)
